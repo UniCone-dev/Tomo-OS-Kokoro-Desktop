@@ -44,7 +44,7 @@
 ## Install
 
 ```bash
-git clone https://github.com/UniCone-dev/Tomo-OS-Kokoro.git   # <- use your own repository URL
+git clone https://github.com/UniCone-dev/Tomo-OS-Kokoro-Desktop.git   # <- use your own repository URL
 cd Tomo-OS-Kokoro/installer
 ./install.sh          # installs to ~/.local/share
 ./apply.sh light      # or: ./apply.sh dark
