@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Id": "kwin4_decoration_qml_kokoroaurora",
+    "Name": "Kokoro Aurora",
+    "Description": "Kokoro Aurora - animated QML window decoration for Tomo OS / Kokoro Desktop. Light/Dark follows the colour scheme.",
+    "Version": "2.3.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ]
+  },
+  "KPackageStructure": "KWin/Decoration",
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

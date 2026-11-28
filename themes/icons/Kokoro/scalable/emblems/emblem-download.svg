@@ -1,0 +1,9 @@
+<svg shape-rendering="geometricPrecision" text-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><defs><filter id="n125" x="-25%" y="-25%" width="150%" height="155%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="b1"/><feOffset in="b1" dx="-2" dy="-2" result="o1"/>
+<feFlood flood-color="#FFFFFF" flood-opacity=".95"/><feComposite in2="o1" operator="in" result="hl"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.6" result="b2"/><feOffset in="b2" dx="2.6" dy="4" result="o2"/>
+<feFlood flood-color="#A9B5CE" flood-opacity=".60"/><feComposite in2="o2" operator="in" result="sh"/>
+<feMerge><feMergeNode in="sh"/><feMergeNode in="hl"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="g125" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DB4F0"/><stop offset="1" stop-color="#3F7FD8"/></linearGradient>
+<linearGradient id="s125" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs><rect x="8" y="8" width="112" height="112" rx="32" fill="url(#g125)"/><rect x="8" y="8" width="112" height="112" rx="32" fill="url(#s125)"/><g transform="translate(64 64) scale(1.17) translate(-64 -64)"><path d="M64 36 V80 M44 62 L64 84 L84 62" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="1" /></g></svg>

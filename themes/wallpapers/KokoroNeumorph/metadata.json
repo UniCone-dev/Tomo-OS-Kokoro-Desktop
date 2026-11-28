@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Id": "KokoroNeumorph",
+    "License": "MIT",
+    "Name": "Kokoro Neumorph"
+  }
+}

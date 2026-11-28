@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="backgroundColor" type="String"><default>#CFE9FB</default></entry>
+        <entry name="backgroundColor2" type="String"><default>#B2DAF7</default></entry>
+        <entry name="useGradient" type="Bool"><default>true</default></entry>
+        <entry name="gradientDirection" type="Int"><default>2</default></entry>
+        <entry name="opacity" type="Int"><default>96</default></entry>
+        <entry name="textColor" type="String"><default>#34566A</default></entry>
+        <entry name="accentColor" type="String"><default>#65C6A3</default></entry>
+        <entry name="textShadow" type="Bool"><default>false</default></entry>
+        <entry name="cornerRadius" type="Int"><default>8</default></entry>
+        <entry name="borderWidth" type="Int"><default>0</default></entry>
+        <entry name="borderColor" type="String"><default>#FFFFFF</default></entry>
+        <entry name="borderOpacity" type="Int"><default>40</default></entry>
+        <entry name="shadowEnabled" type="Bool"><default>true</default></entry>
+        <entry name="shadowStrength" type="Int"><default>32</default></entry>
+        <entry name="shineStyle" type="Int"><default>1</default></entry>
+        <entry name="shineStrength" type="Int"><default>30</default></entry>
+        <entry name="padding" type="Int"><default>16</default></entry>
+        <entry name="fontScale" type="Int"><default>100</default></entry>
+        <entry name="autoScale" type="Bool"><default>false</default></entry>
+        <entry name="fontFamily" type="String"><default></default></entry>
+        <entry name="noteText" type="String"><default></default></entry>
+        <entry name="fontSize" type="Int"><default>14</default></entry>
+        <entry name="showHeader" type="Bool"><default>false</default></entry>
+        <entry name="headerTitle" type="String"><default>NOTES</default></entry>
+        <entry name="lockEditing" type="Bool"><default>false</default></entry>
+        <entry name="autoSaveFile" type="Bool"><default>true</default></entry>
+        <entry name="saveFolder" type="String"><default>~/Documents/Kokoro Notes</default></entry>
+        <entry name="fileName" type="String"><default></default></entry>
+        <entry name="showCount" type="Bool"><default>false</default></entry>
+        <entry name="localeOverride" type="String"><default></default></entry>
+    </group>
+</kcfg>

@@ -1,0 +1,19 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Category": "Environment and Weather",
+    "Description": "Current weather and forecast in your language, set by city name.",
+    "Icon": "weather-showers-scattered",
+    "Id": "com.tomo.kokoro.weather",
+    "Name": "Kokoro Weather",
+    "Version": "0.2.0",
+    "License": "MIT"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

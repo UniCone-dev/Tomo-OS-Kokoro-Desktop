@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "UniCone-dev",
+                "Website": "https://github.com/UniCone-dev"
+            }
+        ],
+        "Category": "",
+        "Description": "Tomo Light - soft neumorphic global theme for Tomo OS (Kokoro Desktop): colours, Plasma style, window decoration, icons, splash and wallpaper in one click",
+        "Id": "org.tomo.light",
+        "License": "MIT",
+        "Name": "Tomo Light",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "Version": "1.3.0",
+        "Website": "https://github.com/UniCone-dev"
+    },
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "X-Plasma-APIVersion": "2"
+}

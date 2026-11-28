@@ -1,0 +1,16 @@
+Tomo Drawer
+Copyright (C) 2026 UniCone-dev <https://github.com/UniCone-dev>
+
+Licensing of this plasmoid is mixed, file by file:
+
+  * Files written by UniCone-dev for Tomo OS (see the SPDX line at the top of
+    each file) are licensed under the MIT License.
+  * Files derived from Plasma Drawer (Copyright (C) Connor Popp,
+    https://github.com/p-connor/plasma-drawer) and from Kicker (Copyright (C)
+    2013-2017 Eike Hein and others, KDE) keep their original copyright notices and
+    remain under the GNU General Public License, version 2 or (at your option)
+    any later version. See COPYING. These notices must stay in place.
+
+Because the plasmoid links these GPL files together with the MIT files, the plasmoid
+as a whole is distributed under GPL-2.0-or-later (this is what metadata.json declares).
+MIT-licensed files can be reused on their own under the MIT terms.

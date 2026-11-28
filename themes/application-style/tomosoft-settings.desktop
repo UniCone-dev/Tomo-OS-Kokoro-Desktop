@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TomoSoft Style Settings
+Comment=Adjust roundness, depth, accent, transparency and animation of the TomoSoft application style
+Exec=tomosoft-settings
+Icon=preferences-desktop-theme
+Terminal=false
+Categories=Settings;DesktopSettings;Qt;KDE;
+X-KDE-Keywords=style,theme,neumorphic,tomosoft,widgets

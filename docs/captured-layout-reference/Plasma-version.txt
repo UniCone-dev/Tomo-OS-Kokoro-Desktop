@@ -1,0 +1,4 @@
+QThreadStorage: Thread 0x55ea2de072b0 exited after QThreadStorage 8 destroyed
+QThreadStorage: Thread 0x55ea2de072b0 exited after QThreadStorage 3 destroyed
+QThreadStorage: Thread 0x55ea2de072b0 exited after QThreadStorage 2 destroyed
+plasmashell 6.3.6

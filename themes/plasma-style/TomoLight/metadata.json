@@ -1,0 +1,17 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Description": "Tomo OS Plasma style (light): soft pastel glass, big round corners",
+    "Id": "TomoLight",
+    "License": "MIT",
+    "Name": "Tomo Light",
+    "Version": "0.2",
+    "Website": "https://github.com/UniCone-dev"
+  },
+  "KPackageStructure": "Plasma/Theme"
+}

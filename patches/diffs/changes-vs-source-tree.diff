@@ -1,0 +1,504 @@
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.dark/contents/colors themes/look-and-feel/org.tomo.dark/contents/colors
+--- source-code/look-and-feel/org.tomo.dark/contents/colors	1970-01-01 00:00:00.000000000 +0000
++++ themes/look-and-feel/org.tomo.dark/contents/colors	2026-11-28 09:18:27.740582015 +0000
+@@ -0,0 +1,134 @@
++# Tomo OS - made by UniCone-dev
++[Colors:Window]
++BackgroundAlternate=44,46,60
++BackgroundNormal=37,34,44
++DecorationFocus=122,184,245
++DecorationHover=122,184,245
++ForegroundActive=122,184,245
++ForegroundInactive=154,149,166
++ForegroundLink=141,188,245
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=236,232,240
++ForegroundPositive=63,174,122
++ForegroundVisited=182,160,240
++
++[Colors:View]
++BackgroundAlternate=36,37,49
++BackgroundNormal=30,28,37
++DecorationFocus=122,184,245
++DecorationHover=122,184,245
++ForegroundActive=122,184,245
++ForegroundInactive=154,149,166
++ForegroundLink=141,188,245
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=236,232,240
++ForegroundPositive=63,174,122
++ForegroundVisited=182,160,240
++
++[Colors:Button]
++BackgroundAlternate=56,61,80
++BackgroundNormal=47,44,58
++DecorationFocus=122,184,245
++DecorationHover=122,184,245
++ForegroundActive=122,184,245
++ForegroundInactive=154,149,166
++ForegroundLink=141,188,245
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=236,232,240
++ForegroundPositive=63,174,122
++ForegroundVisited=182,160,240
++
++[Colors:Tooltip]
++BackgroundAlternate=44,46,60
++BackgroundNormal=47,44,58
++DecorationFocus=122,184,245
++DecorationHover=122,184,245
++ForegroundActive=122,184,245
++ForegroundInactive=154,149,166
++ForegroundLink=141,188,245
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=236,232,240
++ForegroundPositive=63,174,122
++ForegroundVisited=182,160,240
++
++[Colors:Complementary]
++BackgroundAlternate=44,46,60
++BackgroundNormal=47,44,58
++DecorationFocus=122,184,245
++DecorationHover=122,184,245
++ForegroundActive=122,184,245
++ForegroundInactive=154,149,166
++ForegroundLink=141,188,245
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=236,232,240
++ForegroundPositive=63,174,122
++ForegroundVisited=182,160,240
++
++[Colors:Header]
++BackgroundAlternate=44,46,60
++BackgroundNormal=37,34,44
++DecorationFocus=122,184,245
++DecorationHover=122,184,245
++ForegroundActive=122,184,245
++ForegroundInactive=154,149,166
++ForegroundLink=141,188,245
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=236,232,240
++ForegroundPositive=63,174,122
++ForegroundVisited=182,160,240
++
++[Colors:Selection]
++BackgroundAlternate=107,162,216
++BackgroundNormal=122,184,245
++DecorationFocus=27,26,34
++DecorationHover=27,26,34
++ForegroundActive=27,26,34
++ForegroundInactive=65,89,118
++ForegroundLink=27,26,34
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=27,26,34
++ForegroundPositive=63,174,122
++ForegroundVisited=27,26,34
++
++[ColorEffects:Disabled]
++Color=56,56,56
++ColorAmount=0
++ColorEffect=0
++ContrastAmount=0.65
++ContrastEffect=1
++IntensityAmount=0.1
++IntensityEffect=2
++
++[ColorEffects:Inactive]
++ChangeSelectedColor=true
++Color=112,111,110
++ColorAmount=0.025
++ColorEffect=2
++ContrastAmount=0.1
++ContrastEffect=2
++Enable=false
++IntensityAmount=0
++IntensityEffect=0
++
++[General]
++ColorScheme=TomoOSSkyDark
++Name=Tomo OS Sky Dark
++shadeSortColumn=true
++
++[KDE]
++contrast=4
++
++[WM]
++activeBackground=44,93,140
++activeBlend=44,93,140
++activeForeground=234,245,255
++inactiveBackground=44,46,60
++inactiveBlend=44,46,60
++inactiveForeground=154,149,166
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.dark/contents/defaults themes/look-and-feel/org.tomo.dark/contents/defaults
+--- source-code/look-and-feel/org.tomo.dark/contents/defaults	2026-11-28 08:14:50.000000000 +0000
++++ themes/look-and-feel/org.tomo.dark/contents/defaults	2026-11-28 09:18:27.740492307 +0000
+@@ -13,6 +13,8 @@
+ [kwinrc][org.kde.kdecoration2]
+ library=org.kde.kwin.aurorae
+ theme=__aurorae__qml__kwin4_decoration_qml_kokoroaurora
++ButtonsOnLeft=M
++ButtonsOnRight=SIX
+ 
+ [plasmarc][Theme]
+ name=TomoDark
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.dark/contents/layouts/org.kde.plasma.desktop-layout.js themes/look-and-feel/org.tomo.dark/contents/layouts/org.kde.plasma.desktop-layout.js
+--- source-code/look-and-feel/org.tomo.dark/contents/layouts/org.kde.plasma.desktop-layout.js	2026-11-28 08:15:20.000000000 +0000
++++ themes/look-and-feel/org.tomo.dark/contents/layouts/org.kde.plasma.desktop-layout.js	2026-11-28 09:18:27.740878275 +0000
+@@ -59,16 +59,46 @@
+ });
+ 
+ // ---------------------------------------------------------------- desktop
++var WALLPAPER_ID = "TomoFujiSakuraNight";
++var WALLPAPER_FILE = "2048x1152.png";
++
++// Look for the bundled wallpaper in the user's and in the system wallpaper folders.
++function findWallpaper() {
++    var rel = "wallpapers/" + WALLPAPER_ID + "/contents/images/" + WALLPAPER_FILE;
++    var cands = [];
++    attempt(function () { cands.push(userDataPath("data", rel)); });
++    attempt(function () { cands.push(userDataPath() + "/.local/share/" + rel); });
++    cands.push("/usr/share/" + rel);
++    cands.push("/usr/local/share/" + rel);
++    for (var n = 0; n < cands.length; n++) {
++        var ok = false;
++        attempt(function () { ok = fileExists(cands[n]); });
++        if (ok) return cands[n];
++    }
++    return "";
++}
++var wallpaperPath = findWallpaper();
++
+ var ds = desktops();
+ for (var i = 0; i < ds.length; i++) {
+     var d = ds[i];
+-    d.wallpaperPlugin = "org.kokoro.dynamic";
+-    attempt(function () {
+-        d.currentConfigGroup = ["Wallpaper", "org.kokoro.dynamic", "General"];
+-        d.writeConfig("Animate", "true");
+-        d.writeConfig("Intensity", "100");
+-        d.writeConfig("Mode", "auto");
+-    });
++    if (wallpaperPath !== "") {
++        d.wallpaperPlugin = "org.kde.image";
++        attempt(function () {
++            d.currentConfigGroup = ["Wallpaper", "org.kde.image", "General"];
++            d.writeConfig("Image", "file://" + wallpaperPath);
++            d.writeConfig("FillMode", "2");
++        });
++    } else {
++        // Wallpaper pack not installed: fall back to the animated Kokoro wallpaper.
++        d.wallpaperPlugin = "org.kokoro.dynamic";
++        attempt(function () {
++            d.currentConfigGroup = ["Wallpaper", "org.kokoro.dynamic", "General"];
++            d.writeConfig("Animate", "true");
++            d.writeConfig("Intensity", "100");
++            d.writeConfig("Mode", "dark");
++        });
++    }
+ 
+     // x, y, width, height are in grid units (1920x1080 reference screen)
+     d.addWidget("com.tomo.kokoro.clock",     gridUnit * 47.1, gridUnit * 0,    gridUnit * 14.2, gridUnit * 8.9);
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.dark/metadata.json themes/look-and-feel/org.tomo.dark/metadata.json
+--- source-code/look-and-feel/org.tomo.dark/metadata.json	2026-11-28 08:14:50.000000000 +0000
++++ themes/look-and-feel/org.tomo.dark/metadata.json	2026-11-28 09:18:27.740764349 +0000
+@@ -1,22 +1,22 @@
+ {
+-  "KPlugin": {
+-    "Authors": [
+-      {
+-        "Name": "UniCone-dev",
++    "KPlugin": {
++        "Authors": [
++            {
++                "Name": "UniCone-dev",
++                "Website": "https://github.com/UniCone-dev"
++            }
++        ],
++        "Category": "",
++        "Description": "Tomo Dark - soft neumorphic global theme for Tomo OS (Kokoro Desktop): colours, Plasma style, window decoration, icons, splash and wallpaper in one click",
++        "Id": "org.tomo.dark",
++        "License": "MIT",
++        "Name": "Tomo Dark",
++        "ServiceTypes": [
++            "Plasma/LookAndFeel"
++        ],
++        "Version": "1.3.0",
+         "Website": "https://github.com/UniCone-dev"
+-      }
+-    ],
+-    "Category": "",
+-    "Description": "Tomo Dark - soft neumorphic, animated global theme for Tomo OS (Kokoro Desktop)",
+-    "Id": "org.tomo.dark",
+-    "License": "MIT",
+-    "Name": "Tomo Dark",
+-    "ServiceTypes": [
+-      "Plasma/LookAndFeel"
+-    ],
+-    "Version": "2.0",
+-    "Website": "https://github.com/UniCone-dev"
+-  },
+-  "KPackageStructure": "Plasma/LookAndFeel",
+-  "X-Plasma-APIVersion": "2"
++    },
++    "KPackageStructure": "Plasma/LookAndFeel",
++    "X-Plasma-APIVersion": "2"
+ }
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.light/contents/colors themes/look-and-feel/org.tomo.light/contents/colors
+--- source-code/look-and-feel/org.tomo.light/contents/colors	1970-01-01 00:00:00.000000000 +0000
++++ themes/look-and-feel/org.tomo.light/contents/colors	2026-11-28 09:18:27.740117446 +0000
+@@ -0,0 +1,134 @@
++# Tomo OS - made by UniCone-dev
++[Colors:Window]
++BackgroundAlternate=233,237,233
++BackgroundNormal=246,242,239
++DecorationFocus=63,174,152
++DecorationHover=63,174,152
++ForegroundActive=63,174,152
++ForegroundInactive=140,135,148
++ForegroundLink=59,134,212
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=59,56,68
++ForegroundPositive=63,174,122
++ForegroundVisited=139,111,208
++
++[Colors:View]
++BackgroundAlternate=241,245,242
++BackgroundNormal=252,250,248
++DecorationFocus=63,174,152
++DecorationHover=63,174,152
++ForegroundActive=63,174,152
++ForegroundInactive=140,135,148
++ForegroundLink=59,134,212
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=59,56,68
++ForegroundPositive=63,174,122
++ForegroundVisited=139,111,208
++
++[Colors:Button]
++BackgroundAlternate=228,240,236
++BackgroundNormal=251,249,247
++DecorationFocus=63,174,152
++DecorationHover=63,174,152
++ForegroundActive=63,174,152
++ForegroundInactive=140,135,148
++ForegroundLink=59,134,212
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=59,56,68
++ForegroundPositive=63,174,122
++ForegroundVisited=139,111,208
++
++[Colors:Tooltip]
++BackgroundAlternate=233,237,233
++BackgroundNormal=255,253,251
++DecorationFocus=63,174,152
++DecorationHover=63,174,152
++ForegroundActive=63,174,152
++ForegroundInactive=140,135,148
++ForegroundLink=59,134,212
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=59,56,68
++ForegroundPositive=63,174,122
++ForegroundVisited=139,111,208
++
++[Colors:Complementary]
++BackgroundAlternate=233,237,233
++BackgroundNormal=251,249,247
++DecorationFocus=63,174,152
++DecorationHover=63,174,152
++ForegroundActive=63,174,152
++ForegroundInactive=140,135,148
++ForegroundLink=59,134,212
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=59,56,68
++ForegroundPositive=63,174,122
++ForegroundVisited=139,111,208
++
++[Colors:Header]
++BackgroundAlternate=233,237,233
++BackgroundNormal=246,242,239
++DecorationFocus=63,174,152
++DecorationHover=63,174,152
++ForegroundActive=63,174,152
++ForegroundInactive=140,135,148
++ForegroundLink=59,134,212
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=59,56,68
++ForegroundPositive=63,174,122
++ForegroundVisited=139,111,208
++
++[Colors:Selection]
++BackgroundAlternate=55,153,134
++BackgroundNormal=63,174,152
++DecorationFocus=255,255,255
++DecorationHover=255,255,255
++ForegroundActive=255,255,255
++ForegroundInactive=178,223,214
++ForegroundLink=255,255,255
++ForegroundNegative=229,86,111
++ForegroundNeutral=232,163,61
++ForegroundNormal=255,255,255
++ForegroundPositive=63,174,122
++ForegroundVisited=255,255,255
++
++[ColorEffects:Disabled]
++Color=56,56,56
++ColorAmount=0
++ColorEffect=0
++ContrastAmount=0.65
++ContrastEffect=1
++IntensityAmount=0.1
++IntensityEffect=2
++
++[ColorEffects:Inactive]
++ChangeSelectedColor=true
++Color=112,111,110
++ColorAmount=0.025
++ColorEffect=2
++ContrastAmount=0.1
++ContrastEffect=2
++Enable=false
++IntensityAmount=0
++IntensityEffect=0
++
++[General]
++ColorScheme=TomoOSMintLight
++Name=Tomo OS Mint Light
++shadeSortColumn=true
++
++[KDE]
++contrast=4
++
++[WM]
++activeBackground=124,207,194
++activeBlend=124,207,194
++activeForeground=20,59,51
++inactiveBackground=233,237,233
++inactiveBlend=233,237,233
++inactiveForeground=140,135,148
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.light/contents/defaults themes/look-and-feel/org.tomo.light/contents/defaults
+--- source-code/look-and-feel/org.tomo.light/contents/defaults	2026-11-28 08:14:50.000000000 +0000
++++ themes/look-and-feel/org.tomo.light/contents/defaults	2026-11-28 09:18:27.739928631 +0000
+@@ -13,6 +13,8 @@
+ [kwinrc][org.kde.kdecoration2]
+ library=org.kde.kwin.aurorae
+ theme=__aurorae__qml__kwin4_decoration_qml_kokoroaurora
++ButtonsOnLeft=M
++ButtonsOnRight=SIX
+ 
+ [plasmarc][Theme]
+ name=TomoLight
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.light/contents/layouts/org.kde.plasma.desktop-layout.js themes/look-and-feel/org.tomo.light/contents/layouts/org.kde.plasma.desktop-layout.js
+--- source-code/look-and-feel/org.tomo.light/contents/layouts/org.kde.plasma.desktop-layout.js	2026-11-28 08:15:20.000000000 +0000
++++ themes/look-and-feel/org.tomo.light/contents/layouts/org.kde.plasma.desktop-layout.js	2026-11-28 09:18:27.740404945 +0000
+@@ -59,16 +59,46 @@
+ });
+ 
+ // ---------------------------------------------------------------- desktop
++var WALLPAPER_ID = "TomoFujiSakuraDay";
++var WALLPAPER_FILE = "2500x1663.png";
++
++// Look for the bundled wallpaper in the user's and in the system wallpaper folders.
++function findWallpaper() {
++    var rel = "wallpapers/" + WALLPAPER_ID + "/contents/images/" + WALLPAPER_FILE;
++    var cands = [];
++    attempt(function () { cands.push(userDataPath("data", rel)); });
++    attempt(function () { cands.push(userDataPath() + "/.local/share/" + rel); });
++    cands.push("/usr/share/" + rel);
++    cands.push("/usr/local/share/" + rel);
++    for (var n = 0; n < cands.length; n++) {
++        var ok = false;
++        attempt(function () { ok = fileExists(cands[n]); });
++        if (ok) return cands[n];
++    }
++    return "";
++}
++var wallpaperPath = findWallpaper();
++
+ var ds = desktops();
+ for (var i = 0; i < ds.length; i++) {
+     var d = ds[i];
+-    d.wallpaperPlugin = "org.kokoro.dynamic";
+-    attempt(function () {
+-        d.currentConfigGroup = ["Wallpaper", "org.kokoro.dynamic", "General"];
+-        d.writeConfig("Animate", "true");
+-        d.writeConfig("Intensity", "100");
+-        d.writeConfig("Mode", "auto");
+-    });
++    if (wallpaperPath !== "") {
++        d.wallpaperPlugin = "org.kde.image";
++        attempt(function () {
++            d.currentConfigGroup = ["Wallpaper", "org.kde.image", "General"];
++            d.writeConfig("Image", "file://" + wallpaperPath);
++            d.writeConfig("FillMode", "2");
++        });
++    } else {
++        // Wallpaper pack not installed: fall back to the animated Kokoro wallpaper.
++        d.wallpaperPlugin = "org.kokoro.dynamic";
++        attempt(function () {
++            d.currentConfigGroup = ["Wallpaper", "org.kokoro.dynamic", "General"];
++            d.writeConfig("Animate", "true");
++            d.writeConfig("Intensity", "100");
++            d.writeConfig("Mode", "light");
++        });
++    }
+ 
+     // x, y, width, height are in grid units (1920x1080 reference screen)
+     d.addWidget("com.tomo.kokoro.clock",     gridUnit * 47.1, gridUnit * 0,    gridUnit * 14.2, gridUnit * 8.9);
+diff -ruN -x '*.png' -x '*.jpg' -x '*.svg' -x wallpapers -x drawer -x branding source-code/look-and-feel/org.tomo.light/metadata.json themes/look-and-feel/org.tomo.light/metadata.json
+--- source-code/look-and-feel/org.tomo.light/metadata.json	2026-11-28 08:14:50.000000000 +0000
++++ themes/look-and-feel/org.tomo.light/metadata.json	2026-11-28 09:18:27.740343973 +0000
+@@ -1,22 +1,22 @@
+ {
+-  "KPlugin": {
+-    "Authors": [
+-      {
+-        "Name": "UniCone-dev",
++    "KPlugin": {
++        "Authors": [
++            {
++                "Name": "UniCone-dev",
++                "Website": "https://github.com/UniCone-dev"
++            }
++        ],
++        "Category": "",
++        "Description": "Tomo Light - soft neumorphic global theme for Tomo OS (Kokoro Desktop): colours, Plasma style, window decoration, icons, splash and wallpaper in one click",
++        "Id": "org.tomo.light",
++        "License": "MIT",
++        "Name": "Tomo Light",
++        "ServiceTypes": [
++            "Plasma/LookAndFeel"
++        ],
++        "Version": "1.3.0",
+         "Website": "https://github.com/UniCone-dev"
+-      }
+-    ],
+-    "Category": "",
+-    "Description": "Tomo Light - soft neumorphic, animated global theme for Tomo OS (Kokoro Desktop)",
+-    "Id": "org.tomo.light",
+-    "License": "MIT",
+-    "Name": "Tomo Light",
+-    "ServiceTypes": [
+-      "Plasma/LookAndFeel"
+-    ],
+-    "Version": "2.0",
+-    "Website": "https://github.com/UniCone-dev"
+-  },
+-  "KPackageStructure": "Plasma/LookAndFeel",
+-  "X-Plasma-APIVersion": "2"
++    },
++    "KPackageStructure": "Plasma/LookAndFeel",
++    "X-Plasma-APIVersion": "2"
+ }
