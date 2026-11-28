@@ -1,0 +1,19 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Category": "Date and Time",
+    "Description": "A soft glass-style desktop clock with localized dates.",
+    "Icon": "clock",
+    "Id": "com.tomo.kokoro.clock",
+    "Name": "Kokoro Clock",
+    "Version": "0.2.0",
+    "License": "MIT"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

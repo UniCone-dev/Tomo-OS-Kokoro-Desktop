@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Id": "TomoFujiSakuraDay",
+    "License": "See THIRD-PARTY-NOTICES.md",
+    "Name": "Tomo Fuji Sakura (Day)"
+  }
+}

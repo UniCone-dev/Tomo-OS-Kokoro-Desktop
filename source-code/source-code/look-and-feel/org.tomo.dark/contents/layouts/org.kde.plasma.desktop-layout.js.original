@@ -1,0 +1,26 @@
+// Kokoro Desktop default layout: floating dock at the bottom, desktop widgets, animated wallpaper.
+var panel = new Panel;
+panel.location = "bottom";
+panel.height = 2 * Math.floor(gridUnit * 3.2 / 2);
+panel.alignment = "center";
+panel.lengthMode = "fit";
+panel.floating = true;
+panel.opacity = "adaptive";
+panel.addWidget("org.kde.plasma.kickoff");
+panel.addWidget("org.kde.plasma.icontasks");
+panel.addWidget("org.kde.plasma.marginsseparator");
+panel.addWidget("org.kde.plasma.systemtray");
+panel.addWidget("org.kde.plasma.digitalclock");
+
+var ds = desktops();
+for (var i = 0; i < ds.length; i++) {
+    var d = ds[i];
+    d.wallpaperPlugin = "org.kokoro.dynamic";
+    d.currentConfigGroup = ["Wallpaper", "org.kokoro.dynamic", "General"];
+    d.writeConfig("Mode", "auto");
+    d.writeConfig("Animate", "true");
+    d.writeConfig("Intensity", "100");
+    d.addWidget("org.kde.plasma.analogclock", gridUnit * 3, gridUnit * 3, gridUnit * 14, gridUnit * 14);
+    d.addWidget("org.kde.plasma.weather", gridUnit * 19, gridUnit * 3, gridUnit * 18, gridUnit * 10);
+    d.addWidget("org.kde.plasma.notes", gridUnit * 3, gridUnit * 19, gridUnit * 14, gridUnit * 12);
+}

@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Tomo Dark
+Description=Tomo boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/tomo-dark
+ScriptFile=/usr/share/plymouth/themes/tomo-dark/tomo-dark.script

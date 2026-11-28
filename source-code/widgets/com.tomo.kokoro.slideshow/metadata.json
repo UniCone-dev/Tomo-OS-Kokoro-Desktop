@@ -1,0 +1,19 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Category": "Graphics",
+    "Description": "A glossy photo slideshow from a local folder.",
+    "Icon": "image-x-generic",
+    "Id": "com.tomo.kokoro.slideshow",
+    "Name": "Kokoro Photo Frame",
+    "Version": "0.2.0",
+    "License": "MIT"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

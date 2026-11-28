@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>KokoroAuroraConfig</class>
+ <widget class="QWidget" name="KokoroAuroraConfig">
+  <property name="windowTitle"><string>Kokoro Aurora Settings</string></property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <item>
+    <widget class="QTabWidget" name="settingsTabs">
+     <property name="currentIndex"><number>0</number></property>
+     <widget class="QWidget" name="appearanceTab">
+      <attribute name="title"><string>Appearance</string></attribute>
+      <layout class="QFormLayout" name="appearanceForm">
+       <item row="0" column="0"><widget class="QLabel" name="paletteLabel"><property name="text"><string>Colour palette</string></property></widget></item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="kcfg_Palette">
+         <property name="kcfg_property" stdset="0"><string notr="true">currentText</string></property>
+         <item><property name="text"><string>Mint</string></property></item>
+         <item><property name="text"><string>Lavender</string></property></item>
+         <item><property name="text"><string>Sakura</string></property></item>
+         <item><property name="text"><string>Sky</string></property></item>
+         <item><property name="text"><string>Gray</string></property></item>
+        </widget>
+       </item>
+       <item row="1" column="0"><widget class="QLabel" name="appearanceLabel"><property name="text"><string>Appearance mode (Auto follows colours)</string></property></widget></item>
+       <item row="1" column="1">
+        <widget class="QComboBox" name="kcfg_Appearance">
+         <property name="kcfg_property" stdset="0"><string notr="true">currentText</string></property>
+         <item><property name="text"><string>Auto</string></property></item>
+         <item><property name="text"><string>Light</string></property></item>
+         <item><property name="text"><string>Dark</string></property></item>
+        </widget>
+       </item>
+       <item row="2" column="0"><widget class="QLabel" name="cornerLabel"><property name="text"><string>Corner radius</string></property></widget></item>
+       <item row="2" column="1"><widget class="QSpinBox" name="kcfg_CornerRadius"><property name="minimum"><number>0</number></property><property name="maximum"><number>36</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="3" column="0"><widget class="QLabel" name="heightLabel"><property name="text"><string>Titlebar height</string></property></widget></item>
+       <item row="3" column="1"><widget class="QSpinBox" name="kcfg_TitlebarHeight"><property name="minimum"><number>30</number></property><property name="maximum"><number>72</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="4" column="0"><widget class="QLabel" name="borderLabel"><property name="text"><string>Window border thickness</string></property></widget></item>
+       <item row="4" column="1"><widget class="QSpinBox" name="kcfg_BorderWidth"><property name="minimum"><number>0</number></property><property name="maximum"><number>20</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="5" column="0"><widget class="QLabel" name="headerStyleLabel"><property name="text"><string>Titlebar surface</string></property></widget></item>
+       <item row="5" column="1"><widget class="QComboBox" name="kcfg_HeaderStyle">
+         <property name="kcfg_property" stdset="0"><string notr="true">currentText</string></property><item><property name="text"><string>Gradient</string></property></item><item><property name="text"><string>Solid</string></property></item></widget></item>
+       <item row="6" column="0"><widget class="QLabel" name="headerOpacityLabel"><property name="text"><string>Titlebar opacity</string></property></widget></item>
+       <item row="6" column="1"><widget class="QSpinBox" name="kcfg_HeaderOpacity"><property name="minimum"><number>30</number></property><property name="maximum"><number>100</number></property><property name="suffix"><string> %</string></property></widget></item>
+       <item row="7" column="0"><widget class="QLabel" name="bodyOpacityLabel"><property name="text"><string>Frame opacity</string></property></widget></item>
+       <item row="7" column="1"><widget class="QSpinBox" name="kcfg_BodyOpacity"><property name="minimum"><number>30</number></property><property name="maximum"><number>100</number></property><property name="suffix"><string> %</string></property></widget></item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="buttonsTab">
+      <attribute name="title"><string>Buttons &amp; title</string></attribute>
+      <layout class="QFormLayout" name="buttonsForm">
+       <item row="0" column="0"><widget class="QLabel" name="buttonSizeLabel"><property name="text"><string>Button size</string></property></widget></item>
+       <item row="0" column="1"><widget class="QSpinBox" name="kcfg_ButtonSize"><property name="minimum"><number>20</number></property><property name="maximum"><number>44</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="1" column="0"><widget class="QLabel" name="iconSizeLabel"><property name="text"><string>Kokoro icon size</string></property></widget></item>
+       <item row="1" column="1"><widget class="QSpinBox" name="kcfg_ButtonIconSize"><property name="minimum"><number>16</number></property><property name="maximum"><number>40</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="2" column="0"><widget class="QLabel" name="buttonSpacingLabel"><property name="text"><string>Button spacing</string></property></widget></item>
+       <item row="2" column="1"><widget class="QSpinBox" name="kcfg_ButtonSpacing"><property name="minimum"><number>0</number></property><property name="maximum"><number>24</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="3" column="0"><widget class="QLabel" name="alignmentLabel"><property name="text"><string>Window title alignment</string></property></widget></item>
+       <item row="3" column="1"><widget class="QComboBox" name="kcfg_TitleAlignment">
+         <property name="kcfg_property" stdset="0"><string notr="true">currentText</string></property><item><property name="text"><string>Left</string></property></item><item><property name="text"><string>Center</string></property></item><item><property name="text"><string>Right</string></property></item></widget></item>
+       <item row="4" column="0"><widget class="QLabel" name="fontSizeLabel"><property name="text"><string>Title text size</string></property></widget></item>
+       <item row="4" column="1"><widget class="QSpinBox" name="kcfg_TitleFontSize"><property name="minimum"><number>9</number></property><property name="maximum"><number>24</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="5" column="0"><widget class="QLabel" name="titlePaddingLabel"><property name="text"><string>Titlebar side padding</string></property></widget></item>
+       <item row="5" column="1"><widget class="QSpinBox" name="kcfg_TitlePadding"><property name="minimum"><number>0</number></property><property name="maximum"><number>32</number></property><property name="suffix"><string> px</string></property></widget></item>
+       <item row="6" column="0"><widget class="QLabel" name="inactiveDimLabel"><property name="text"><string>Inactive-window dimming</string></property></widget></item>
+       <item row="6" column="1"><widget class="QSpinBox" name="kcfg_InactiveDim"><property name="minimum"><number>0</number></property><property name="maximum"><number>80</number></property><property name="suffix"><string> %</string></property></widget></item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="effectsTab">
+      <attribute name="title"><string>Effects &amp; animation</string></attribute>
+      <layout class="QFormLayout" name="effectsForm">
+       <item row="0" column="0"><widget class="QLabel" name="animationDurationLabel"><property name="text"><string>Animation duration</string></property></widget></item>
+       <item row="0" column="1"><widget class="QSpinBox" name="kcfg_AnimationDuration"><property name="minimum"><number>0</number></property><property name="maximum"><number>700</number></property><property name="singleStep"><number>10</number></property><property name="suffix"><string> ms</string></property></widget></item>
+       <item row="1" column="0"><widget class="QLabel" name="hoverScaleLabel"><property name="text"><string>Button hover scale</string></property></widget></item>
+       <item row="1" column="1"><widget class="QSpinBox" name="kcfg_HoverScale"><property name="minimum"><number>100</number></property><property name="maximum"><number>140</number></property><property name="suffix"><string> %</string></property></widget></item>
+       <item row="2" column="0" colspan="2"><widget class="QCheckBox" name="kcfg_AnimationsEnabled"><property name="text"><string>Enable button and focus animations</string></property></widget></item>
+       <item row="3" column="0" colspan="2"><widget class="QCheckBox" name="kcfg_ShineEnabled"><property name="text"><string>Enable titlebar shine</string></property></widget></item>
+       <item row="4" column="0" colspan="2"><widget class="QCheckBox" name="kcfg_GlowEnabled"><property name="text"><string>Enable button hover glow</string></property></widget></item>
+       <item row="5" column="0" colspan="2"><widget class="QCheckBox" name="kcfg_OutlineEnabled"><property name="text"><string>Show subtle frame outline</string></property></widget></item>
+       <item row="6" column="0" colspan="2"><widget class="QCheckBox" name="kcfg_TitleShadowEnabled"><property name="text"><string>Use title text shadow</string></property></widget></item>
+       <item row="7" column="0" colspan="2"><widget class="QCheckBox" name="kcfg_DebugLog"><property name="text"><string>Write debug info to the system log (journalctl)</string></property></widget></item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="noteLabel">
+     <property name="text"><string>Tip: press Apply in the Window Decorations page. If a change does not show, switch to another decoration, Apply, then switch back to Kokoro Aurora and Apply again.</string></property>
+     <property name="wordWrap"><bool>true</bool></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

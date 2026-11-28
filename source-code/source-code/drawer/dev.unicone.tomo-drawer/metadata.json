@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "UniCone-dev"
+            }
+        ],
+        "Category": "Application Launchers",
+        "Description": "GNOME-overview style fullscreen app drawer for Tomo OS: windows overview (Super key), drag windows between virtual desktops, 5 layouts (GNOME grid, Android pages, pages + dock, A-Z list, folder pages), categories or groups, custom background that recolours the drawer, themes",
+        "Icon": "start-here-kde",
+        "Id": "dev.unicone.tomo-drawer",
+        "License": "GPL-2.0-or-later",
+        "Name": "Tomo Drawer",
+        "Version": "0.5.1",
+        "Website": "https://github.com/UniCone-dev"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": "org.kde.plasma.launchermenu"
+}

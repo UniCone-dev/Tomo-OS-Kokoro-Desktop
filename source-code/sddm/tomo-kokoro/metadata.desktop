@@ -1,0 +1,16 @@
+[SddmGreeterTheme]
+Name=Tomo Kokoro
+Description=Animated Kokoro login screen for Tomo OS
+Author=UniCone-dev
+Copyright=(c) 2026 UniCone-dev
+License=MIT
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/UniCone-dev
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=tomo-kokoro
+Theme-API=2.0
+QtVersion=6

@@ -1,0 +1,12 @@
+# /etc/os-release for Tomo OS (Debian based).  Keep ID_LIKE=debian.
+NAME="Tomo OS"
+PRETTY_NAME="Tomo OS (友) - Kokoro Desktop"
+ID=tomo
+ID_LIKE=debian
+VERSION_ID="0.1"
+VERSION="0.1 (alpha)"
+HOME_URL="https://example.com/tomo"
+LOGO=tomo-logo
+VARIANT="Kokoro Desktop"
+VARIANT_ID=kokoro
+# Tomo (友) = friend, companion.   Kokoro (心) = heart, mind, spirit.

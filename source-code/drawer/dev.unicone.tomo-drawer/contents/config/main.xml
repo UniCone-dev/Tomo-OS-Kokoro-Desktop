@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="icon" type="String">
+      <label>The name of the icon to use for the compact representation (e.g. on a small panel).</label>
+      <default>start-here-kde</default>
+    </entry>
+    <entry name="useCustomButtonImage" type="Bool">
+      <label>Whether to use a custom image instead of an icon in the compact representation (e.g. on a small panel).</label>
+      <default>false</default>
+    </entry>
+    <entry name="customButtonImage" type="Url">
+      <label>The URL of the custom image to use instead of an icon in the compact representation (e.g. on a small panel).</label>
+      <default></default>
+    </entry>
+
+    <entry name="appIconSize" type="Int">
+      <label>The size of the icons in the applications grid</label>
+      <default>88</default>
+    </entry>
+    <entry name="maxNumberColumns" type="Int">
+      <label>The max number of columns in the applications grid</label>
+      <default>7</default>
+    </entry>
+    <entry name="useDirectoryIcons" type="Bool">
+      <label>Determines whether directories should be displayed by their icon rather than a collection of their contents</label>
+      <default>false</default>
+    </entry>
+
+    <entry name="backgroundType" type="Enum">
+      <label>The type of background to use</label>
+      <choices>
+        <choice name="theme">
+          <label>The default background color set by the current Plasma theme</label>
+        </choice>
+        <choice name="custom">
+          <label>A custom color set by the customBackgroundColor property</label>
+        </choice>
+        <choice name="image">
+          <label>A custom image set by the customBackgroundImagePath property</label>
+        </choice>
+      </choices>
+      <default>0</default> <!-- theme -->
+    </entry>
+    <entry name="customBackgroundColor" type="Color">
+      <label>The custom color to use for the background when backgroundType is in custom mode</label>
+      <default>#000000</default>
+    </entry>
+    <entry name="customBackgroundImagePath" type="Path">
+      <label>The custom image path to use for the background when backgroundType is in image mode</label>
+      <default>/home</default>
+    </entry>
+    <entry name="backgroundOpacity" type="Int">
+      <label>The opacity of the background in the fullscreen menu representation</label>
+      <default>70</default>
+    </entry>
+
+    <entry name="themeId" type="Int">
+      <label>Built-in theme: 0 Tomo Light, 1 Tomo Dark, 2 Tomo Glass, 3 Tomo Pastel, 4 Follow Plasma (default)</label>
+      <default>4</default>
+    </entry>
+    <entry name="animationStyle" type="Int">
+      <label>Open animation: 0 slide up (Android), 1 zoom (GNOME), 2 slide from left, 3 slide from right, 4 slide down, 5 fade</label>
+      <default>0</default>
+    </entry>
+    <entry name="uiStyle" type="Int">
+      <label>Look: 0 Simple, 1 Kawaii (Japanese style: soft round tiles, bouncy animations, sakura)</label>
+      <default>1</default>
+    </entry>
+    <entry name="sakura" type="Bool">
+      <label>Falling sakura petals in the Kawaii style</label>
+      <default>true</default>
+    </entry>
+    <entry name="appGroups" type="String">
+      <label>User-made app groups as JSON: [{id, name, apps:[storageId]}]</label>
+      <default>[]</default>
+    </entry>
+    <entry name="showWorkspaces" type="Bool">
+      <label>Show the virtual desktops strip at the top of the drawer</label>
+      <default>true</default>
+    </entry>
+    <entry name="closeOnDesktopSwitch" type="Bool">
+      <label>Close the drawer by itself when the virtual desktop is switched (otherwise it stays open on the new desktop)</label>
+      <default>true</default>
+    </entry>
+    <entry name="overviewEnabled" type="Bool">
+      <label>Windows overview: big desktop tabs with the windows of the desktop below them (Super key / launcher button)</label>
+      <default>true</default>
+    </entry>
+    <entry name="launcherFirst" type="Int">
+      <label>Super key / launcher button: 0 = windows overview first, then apps, then close; 1 = apps first, then windows overview, then close</label>
+      <default>0</default>
+    </entry>
+    <entry name="layoutStyle" type="Int">
+      <label>Layout: 0 GNOME grid, 1 Android pages (favorites + one page per category), 2 Android pages + dock, 3 Android A-Z list, 4 Android folder pages</label>
+      <default>0</default>
+    </entry>
+    <entry name="showCategories" type="Bool">
+      <label>Show apps grouped in categories (off = all apps, make your own groups by dragging)</label>
+      <default>true</default>
+    </entry>
+    <entry name="favoriteApps" type="String">
+      <label>Favorite apps (Android layout page 1) as JSON list of favorite ids</label>
+      <default>[]</default>
+    </entry>
+    <entry name="favoritesSeeded" type="Bool">
+      <label>Favorites were pre-filled once</label>
+      <default>false</default>
+    </entry>
+    <entry name="imageAdaptive" type="Bool">
+      <label>Adapt text, card and accent colours to the custom background image</label>
+      <default>true</default>
+    </entry>
+    <entry name="backgroundDim" type="Int">
+      <label>Darkening (0-80 percent) laid over a custom background image</label>
+      <default>25</default>
+    </entry>
+    <entry name="closeOnBackgroundClick" type="Bool">
+      <label>Close the drawer when an empty area is clicked</label>
+      <default>false</default>
+    </entry>
+    <entry name="backgroundBlur" type="Int">
+      <label>Blur amount (0-100) applied to a custom background image</label>
+      <default>40</default>
+    </entry>
+    <entry name="edgeHandleEnabled" type="Bool">
+      <label>Show a small screen-edge handle that opens the drawer when dragged</label>
+      <default>false</default>
+    </entry>
+    <entry name="edgeHandleSide" type="Int">
+      <label>Edge handle side: 0 left, 1 right</label>
+      <default>1</default>
+    </entry>
+    <entry name="edgeHandleOffset" type="Int">
+      <label>Edge handle vertical position in percent of screen height</label>
+      <default>50</default>
+    </entry>
+
+    <entry name="showSystemActions" type="Bool">
+      <label>Determines whether or not the system actions are displayed</label>
+      <default>false</default>
+    </entry>
+    <entry name="showSystemActionLabels" type="Bool">
+      <label>Determines whether or not the system actions will be displayed with labels</label>
+      <default>false</default>
+    </entry>
+    <entry name="useSymbolicSystemActionIcons" type="Bool">
+      <label>Determines whether or not the system action icons attempt to use their symbolic representations</label>
+      <default>false</default>
+    </entry>
+    <entry name="systemActionIconSize" type="Int">
+      <label>The size of the system action icons (if displayed)</label>
+      <default>48</default>
+    </entry>
+
+    <entry name="appNameFormat" type="Int">
+      <label>The format used in the display of application names: 0 = NameOnly, 1 = GenericNameOnly, 2 = NameAndGenericName, 3 = GenericNameAndName</label>
+      <default>0</default>
+    </entry>
+
+    <entry name="favoriteSystemActions" type="StringList">
+      <label>List of system action favorites.</label>
+      <default>shutdown,reboot,logout</default>
+    </entry>
+    <entry name="hiddenApplications" type="StringList">
+      <label>List of menu id's (usually .desktop file names) of apps that should not be shown in the menu.</label>
+      <default></default>
+    </entry>
+
+    <entry name="showSearch" type="Bool">
+      <label>Determines whether or not the search bar is displayed</label>
+      <default>true</default>
+    </entry>
+    <entry name="searchIconSize" type="Int">
+      <label>The size of the icons in the search results list. If adaptiveSearchIconSize is true, this value specifies the max value.</label>
+      <default>48</default>
+    </entry>
+    <entry name="adaptiveSearchIconSize" type="Bool">
+      <label>Determines whether the icons in the search results list should be shrunk to match their native resolution.</label>
+      <default>false</default>
+    </entry>
+    <entry name="searchRunners" type="StringList">
+      <label>List of KRunner plugin IDs to use in search</label>
+      <default>krunner_services,krunner_systemsettings,krunner_recentdocuments,baloosearch,krunner_placesrunner,locations,krunner_bookmarksrunner,krunner_appstream</default>
+    </entry>
+
+    <entry name="disableAnimations" type="Bool">
+      <label>Disables animations for app grid navigation and search results</label>
+      <default>false</default>
+    </entry>
+    <entry name="animationSpeedMultiplier" type="Double">
+      <label>A multiplier which can be used to adjust the speeds of all animations</label>
+      <default>1.0</default>
+    </entry>
+
+    <entry name="favoritesPortedToKAstats" type="Bool">
+      <label>Whether the favorites are ported to use KActivitiesStats to allow per-activity favorites</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

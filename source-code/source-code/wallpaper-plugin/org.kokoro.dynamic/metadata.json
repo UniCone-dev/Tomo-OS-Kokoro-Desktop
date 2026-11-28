@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Description": "Pastel sky that follows the time of day, drifting orbs, a turning enso ring and night stars.",
+    "Icon": "preferences-desktop-wallpaper",
+    "Id": "org.kokoro.dynamic",
+    "License": "MIT",
+    "Name": "Kokoro Dynamic",
+    "Version": "1.0"
+  },
+  "KPackageStructure": "Plasma/Wallpaper",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

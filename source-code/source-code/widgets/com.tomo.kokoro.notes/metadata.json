@@ -1,0 +1,19 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "UniCone-dev",
+        "Website": "https://github.com/UniCone-dev"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "A sticky note that saves to plain text files.",
+    "Icon": "accessories-text-editor",
+    "Id": "com.tomo.kokoro.notes",
+    "Name": "Kokoro Notes",
+    "Version": "0.2.0",
+    "License": "MIT"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

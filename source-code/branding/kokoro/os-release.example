@@ -1,0 +1,10 @@
+# Put this in /etc/os-release (and /usr/lib/os-release) of your OS image.
+NAME="Kokoro OS"
+PRETTY_NAME="Kokoro OS (心)"
+ID=kokoro
+ID_LIKE=debian
+VERSION_ID="0.1"
+VERSION="0.1 (alpha)"
+HOME_URL="https://example.com/kokoro"
+LOGO=kokoro-logo
+# Meaning: Kokoro = heart, mind, spirit
